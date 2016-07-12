@@ -3,7 +3,7 @@ Welcome to the Controlling-DC-Motor-using-PWM-in-AtMega32 wiki!
 ### How to use? 
 Connect the Forward Direction pin of the motors to the OC1A(PD5) and OC1B(PD4) pins of the microcontroller respectively. Connect the other pin of the motors to Ground.  
  
-To Adjust the Speed of the motor, vary the OCR1A and OCR1B values in the code. 
+To Adjust the Speed of the motor, vary the OCR1A and OCR1B values in the code.(Mind that PWM is in "Inverting mode")  
  
 Compile the (.c)file to get the Hex file. Burn the Hex file to your AtMega32 and you are ready to go. 
  
